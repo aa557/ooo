@@ -1,0 +1,140 @@
+@charset "utf-8";
+
+body {
+    margin: 0;
+
+}
+
+h1 {
+    margin: 0;
+    color: brown;
+    font-weight: normal;
+    /* 要素の文字を標準の太さで表示 */
+}
+
+a {
+    margin: 0;
+    background-color: green;
+    display: block;
+    text-decoration: none;
+    /* 下線をなくす */
+    width: 160px;
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    /* カーソルが指になる */
+}
+
+/* header */
+header {
+    padding: 16px 0;
+    /* headerの下に余白 */
+}
+
+.container {
+    margin: 0 auto;
+    width: calc(100% - 60%);
+    text-align: center;
+    cursor: pointer;
+    display: flex; /* 親要素に対して子要素を横並びにする */
+    justify-content: space-between;  /* 要素を均等に間隔を空けて配置する */
+}
+
+/* main */
+.main-tagu {
+    background-color: antiquewhite;
+    padding-top: 64px; /* 上に余白 */
+    display: flex;
+    justify-content: space-between;
+}
+
+.main-tagu-1{
+    padding: 0 0 0 15%;
+    text-align: center;
+}
+
+.main-tagu a {
+    margin: 64px 0 0 35%;
+}
+
+.main-tagu img {
+   margin: 0 20% 0 0; 
+}
+
+/* 特徴 */
+.tokutyou {
+    padding-top: 64px;
+    display: block;
+}
+
+.tokutyou h1 {
+    text-align: center;
+}
+
+.tokutyou h2 {
+    font-weight: normal;
+}
+
+.tokutyou-l{
+    margin-top: 50px;
+    display: flex;
+    display: inline-flex;
+    gap: 150px;
+    padding: 0 0 0 30%;
+    justify-content: center;
+}
+
+/* ユーザーの声 */
+.yuz h1 {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.yuz1 {
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 300px 0; /* コメントの幅 */
+}
+
+.box1, 
+.box2,
+.box3 {
+    width: 250px;  /* １コメントの幅 */
+    margin-top: 80px;
+}
+
+.yuz--aikon{
+    display: flex;
+    display: inline-flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+
+
+
+
+.fin {
+    background-color: antiquewhite;
+    text-align: center;
+    padding: 70px;
+
+}
+
+.fin a {
+    margin: 50px 44% 0;
+}
+
+
+.fin2 p {
+    background-color: gray;
+    margin: 0;
+    text-align: center;
+    padding: 60px;
+    color: white;
+}
